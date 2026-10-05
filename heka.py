@@ -3,8 +3,11 @@
 from random import shuffle
 
 class HEKA:
-    def __init__(self):
-        self.deck = list(range(52))
+    def __init__(self, key=None):
+        if key == None:
+            self.deck = list(range(52))
+        else:
+        	self.deck = list(key)
         
     def gen_rand_decks(self):
     	shuffle(self.deck)
@@ -42,10 +45,3 @@ class HEKA:
             letter = self.decrypt_letter(letters[x])
             ptxt.append(letter)
         return "".join(ptxt)
-        
-heka = HEKA()
-heka.gen_rand_decks()
-m = [chr(65)] * 100000
-msg = "".join(m)
-ctxt = heka.encrypt(msg)
-print(ctxt)
