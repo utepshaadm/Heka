@@ -22,3 +22,4 @@ With decks facing up, take one card off the front and place it in the rear. Do t
 
 Next, take the first card and insert it into the second card's value. Finally, lookup the value of the card you just inserted and add it with the plaintext letter modulo 26. Decryption is simply ciphertext subtracted by the keystream card modulo 26.
 
+Test vector using zero key: FJMSXBGK
