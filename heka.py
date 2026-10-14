@@ -11,6 +11,11 @@ class HEKA:
         
     def gen_rand_decks(self):
     	shuffle(self.deck)
+    
+    # Nomce should be another deck
+    def add_nonce(self, nonce):
+    	for x in range(52):
+    		self.deck.append(self.deck.pop(nonce[x]))
     	
     def ksa(self):
          self.deck.append(self.deck.pop(0))
